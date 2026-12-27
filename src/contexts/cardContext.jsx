@@ -3,12 +3,9 @@ import { createContext, useContext, useState } from "react";
 const CardContext = createContext(null);
 
 export function CardProvider({ children }) {
-  const [card, setCard] = useState([]);
+  const [card, setCard] = useState([]); // deberia ser cart. Maneja el estado global del carrito (gracias al Provider)
 
-  /** 
-   * Agrega un producto al carrito.
-   * Guarda solo lo necesario para facilitar envío al backend.
-   */
+  //Agregar un producto al carrito. Guarda solo lo necesario para facilitar envío al backend.
   function addToCard(product, cantidad = 1) {
     setCard((prev) => {
       const existing = prev.find((p) => p.id === product.id);

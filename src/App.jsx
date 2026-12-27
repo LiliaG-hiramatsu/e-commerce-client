@@ -13,7 +13,6 @@ function App() {
             <Link to="/">Inicio</Link>
             <Link to="/cart">Carrito</Link>
           </nav>
-
           <Routes>
             <Route path="/" element={<HomePage />} />
             <Route path="/cart" element={<CartPage />} />
