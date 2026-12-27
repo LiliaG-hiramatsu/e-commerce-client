@@ -35,7 +35,7 @@ export default function Navbar() {
     <nav className="flex justify-between items-center px-6 py-3 bg-gray-900 text-white gap-4">
       <Link to="/" className="text-xl font-bold whitespace-nowrap">
         <img className="w-[100px] inline" src="/logo.png" alt="logo ecommerce" />
-        E-Commerce C2-B
+        mi_ecommerce
       </Link>
 
       <div className="relative group">

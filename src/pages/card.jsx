@@ -4,7 +4,9 @@ import OrderModal from "../components/OrderModal";
 import { useNavigate } from "react-router-dom";
 
 export default function CardPage() {
+  //desestructurando lo que devuelve el hook useCard()
   const { card, removeFromCard, clearCard } = useCard();
+  
   const [isModalOpen, setIsModalOpen] = useState(false);
 
   const navigate = useNavigate();
